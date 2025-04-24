@@ -37,6 +37,8 @@ class DinersList(BaseModel):
         import json
         from datetime import datetime
 
+import utils.transport
+import utils.session
         with open(json_path) as f:
             data = json.load(f)
             
